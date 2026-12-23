@@ -1,0 +1,20 @@
+{"sut": "readyset", "workload": "create-cache", "query": "point", "kind": "DEEP", "ok": true}
+{"sut": "readyset", "workload": "create-cache", "query": "agg", "kind": "DEEP", "ok": true}
+{"sut": "readyset", "workload": "create-cache", "query": "marker", "kind": "DEEP", "ok": true}
+{"sut": "readyset", "workload": "create-cache", "query": "cat", "kind": "DEEP", "error": "unknown: Error during RPC (extend_recipe): Failed to plan migration: Operation unsupported: Straddled joins are not supported"}
+{"sut": "readyset", "workload": "create-cache", "query": "cat", "kind": "SHALLOW", "ok": true}
+{"sut": "readyset", "workload": "create-cache", "query": "top", "kind": "DEEP", "error": "unknown: Error during RPC (extend_recipe): Failed to plan migration: Operation unsupported: Straddled joins are not supported"}
+{"sut": "readyset", "workload": "create-cache", "query": "top", "kind": "SHALLOW", "ok": true}
+{"sut": "readyset", "workload": "create-cache", "query": "trend", "kind": "DEEP", "error": "unknown: Error during RPC (extend_recipe): Failed to plan migration: Operation unsupported: Straddled joins are not supported"}
+{"sut": "readyset", "workload": "create-cache", "query": "trend", "kind": "SHALLOW", "ok": true}
+{"sut": "readyset", "workload": "create-cache", "query": "prod", "kind": "DEEP", "error": "unknown: Error during RPC (extend_recipe): Failed to plan migration: Operation unsupported: Straddled joins are not supported"}
+{"sut": "readyset", "workload": "create-cache", "query": "prod", "kind": "SHALLOW", "ok": true}
+{"sut": "readyset", "workload": "point", "clients": 12, "write_rate": 0, "runs": 3, "qps": 156775.453, "p50": 0.069, "p99": 0.179, "pg_ms_per_query": 0.0}
+{"sut": "readyset", "workload": "agg", "clients": 12, "write_rate": 0, "runs": 3, "qps": 84064.012, "p50": 0.135, "p99": 0.247, "pg_ms_per_query": 0.0}
+{"sut": "readyset", "workload": "family", "clients": 12, "write_rate": 0, "runs": 3, "qps": 7.026, "p50": 1209.097, "p99": 5387.556, "pg_ms_per_query": 1681.809}
+{"sut": "readyset", "workload": "point-200c", "clients": 200, "write_rate": 0, "runs": 3, "qps": 143013.752, "p50": 1.35, "p99": 2.909, "pg_ms_per_query": 0.0}
+{"sut": "readyset", "workload": "mixed", "clients": 12, "write_rate": 0, "runs": 3, "qps": 1915.278, "p50": 0.513, "p99": 1.68, "pg_ms_per_query": 7.702}
+{"sut": "readyset", "workload": "mixed", "clients": 12, "write_rate": 1, "runs": 3, "qps": 2937.424, "p50": 0.491, "p99": 1.435, "pg_ms_per_query": 4.149}
+{"sut": "readyset", "workload": "mixed", "clients": 12, "write_rate": 50, "runs": 3, "qps": 65.964, "p50": 0.292, "p99": 2824.414, "pg_ms_per_query": 210.032}
+{"sut": "readyset", "workload": "staleness", "write_via": "proxy", "fresh": 10, "stale_after_8s": 0, "lag_ms_p50": 3.72, "lag_ms_max": 4.13}
+{"sut": "readyset", "workload": "staleness", "write_via": "direct", "fresh": 10, "stale_after_8s": 0, "lag_ms_p50": 3.76, "lag_ms_max": 4.09}

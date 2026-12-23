@@ -1,0 +1,9 @@
+{"sut": "pgbouncer", "workload": "point", "clients": 12, "write_rate": 0, "runs": 3, "qps": 56493.063, "p50": 0.195, "p99": 0.323, "pg_ms_per_query": 0.002}
+{"sut": "pgbouncer", "workload": "agg", "clients": 12, "write_rate": 0, "runs": 3, "qps": 3.073, "p50": 3100.979, "p99": 6625.878, "pg_ms_per_query": 3729.756}
+{"sut": "pgbouncer", "workload": "family", "clients": 12, "write_rate": 0, "runs": 3, "qps": 6.671, "p50": 1327.419, "p99": 5273.922, "pg_ms_per_query": 1757.59}
+{"sut": "pgbouncer", "workload": "point-200c", "clients": 200, "write_rate": 0, "runs": 3, "qps": 44606.885, "p50": 4.439, "p99": 5.577, "pg_ms_per_query": 0.003}
+{"sut": "pgbouncer", "workload": "mixed", "clients": 12, "write_rate": 0, "runs": 3, "qps": 6.945, "p50": 1379.028, "p99": 2798.267, "pg_ms_per_query": 1709.573}
+{"sut": "pgbouncer", "workload": "mixed", "clients": 12, "write_rate": 1, "runs": 3, "qps": 7.039, "p50": 1348.99, "p99": 2723.998, "pg_ms_per_query": 1684.536}
+{"sut": "pgbouncer", "workload": "mixed", "clients": 12, "write_rate": 50, "runs": 3, "qps": 6.945, "p50": 1414.543, "p99": 2853.802, "pg_ms_per_query": 1696.078}
+{"sut": "pgbouncer", "workload": "staleness", "write_via": "proxy", "fresh": 10, "stale_after_8s": 0, "lag_ms_p50": 1.88, "lag_ms_max": 1.94}
+{"sut": "pgbouncer", "workload": "staleness", "write_via": "direct", "fresh": 10, "stale_after_8s": 0, "lag_ms_p50": 1.92, "lag_ms_max": 2.03}

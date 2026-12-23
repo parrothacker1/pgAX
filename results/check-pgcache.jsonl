@@ -1,0 +1,4 @@
+{"sut": "pgcache", "workload": "mixed-agg", "clients": 12, "write_rate": 0, "runs": 3, "qps": 5792.327, "p50": 0.518, "p99": 1.148, "pg_ms_per_query": 1.381}
+{"sut": "pgcache", "workload": "mixed-agg", "clients": 12, "write_rate": 1, "runs": 3, "qps": 1.84, "p50": 5505.077, "p99": 8763.513, "pg_ms_per_query": 4975.644}
+{"sut": "pgcache", "workload": "mixed-agg", "clients": 12, "write_rate": 50, "runs": 3, "qps": 1.757, "p50": 5253.251, "p99": 10930.704, "pg_ms_per_query": 5511.479}
+{"sut": "pgcache", "workload": "marker-hits", "reads": 200, "rows_from_pg": 200}

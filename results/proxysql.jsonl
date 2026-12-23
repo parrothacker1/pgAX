@@ -1,0 +1,9 @@
+{"sut": "proxysql", "workload": "point", "clients": 12, "write_rate": 0, "runs": 3, "qps": 127034.514, "p50": 0.075, "p99": 0.225, "pg_ms_per_query": 0.001}
+{"sut": "proxysql", "workload": "agg", "clients": 12, "write_rate": 0, "runs": 3, "qps": 76321.988, "p50": 0.075, "p99": 0.205, "pg_ms_per_query": 0.062}
+{"sut": "proxysql", "workload": "family", "clients": 12, "write_rate": 0, "runs": 3, "qps": 5.69, "p50": 1512.95, "p99": 6268.983, "pg_ms_per_query": 2021.503}
+{"sut": "proxysql", "workload": "point-200c", "clients": 200, "write_rate": 0, "runs": 3, "qps": 112020.549, "p50": 1.541, "p99": 3.511, "pg_ms_per_query": 0.002}
+{"sut": "proxysql", "workload": "mixed", "clients": 12, "write_rate": 0, "runs": 3, "qps": 12.645, "p50": 0.274, "p99": 3232.684, "pg_ms_per_query": 919.159}
+{"sut": "proxysql", "workload": "mixed", "clients": 12, "write_rate": 1, "runs": 3, "qps": 11.173, "p50": 1049.278, "p99": 3102.483, "pg_ms_per_query": 1038.983}
+{"sut": "proxysql", "workload": "mixed", "clients": 12, "write_rate": 50, "runs": 3, "qps": 12.108, "p50": 933.45, "p99": 3266.86, "pg_ms_per_query": 964.037}
+{"sut": "proxysql", "workload": "staleness", "write_via": "proxy", "fresh": 10, "stale_after_8s": 0, "lag_ms_p50": 4840.12, "lag_ms_max": 4842.35}
+{"sut": "proxysql", "workload": "staleness", "write_via": "direct", "fresh": 10, "stale_after_8s": 0, "lag_ms_p50": 4831.07, "lag_ms_max": 4834.43}

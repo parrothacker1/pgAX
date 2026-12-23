@@ -1,0 +1,4 @@
+{"intermediate": "by_product", "rows": 1000, "plain_query_ms": 640.8, "table_in_pg_ms": 1.08, "ship_arrays_ms": 2.11, "ship_values_ms": 1.48, "ship_temp_copy_ms": 8.2}
+{"intermediate": "by_week_product", "rows": 52980, "plain_query_ms": 663.3, "table_in_pg_ms": 10.43, "ship_arrays_ms": 19.7, "ship_values_ms": 54.03, "ship_temp_copy_ms": 22.32}
+{"intermediate": "by_day_product", "rows": 364866, "plain_query_ms": 675.82, "table_in_pg_ms": 41.73, "ship_arrays_ms": 135.79, "ship_values_ms": 414.46, "ship_temp_copy_ms": 121.47}
+{"insert_ms_plain": 3.27, "insert_ms_with_pg_ivm": 3.49}

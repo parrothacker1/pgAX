@@ -1,0 +1,4 @@
+{"sut": "pgpool", "workload": "mixed-agg", "clients": 12, "write_rate": 0, "runs": 3, "qps": 33659.331, "p50": 0.341, "p99": 0.539, "pg_ms_per_query": 0.0}
+{"sut": "pgpool", "workload": "mixed-agg", "clients": 12, "write_rate": 1, "runs": 3, "qps": 5351.611, "p50": 0.313, "p99": 2.423, "pg_ms_per_query": 1.721}
+{"sut": "pgpool", "workload": "mixed-agg", "clients": 12, "write_rate": 50, "runs": 3, "qps": 162.103, "p50": 0.16, "p99": 2788.273, "pg_ms_per_query": 71.175}
+{"sut": "pgpool", "workload": "marker-hits", "reads": 200, "rows_from_pg": 0}

@@ -1,0 +1,2 @@
+{"sut": "mv", "workload": "agg", "clients": 12, "write_rate": 0, "runs": 3, "qps": 25.908, "p50": 380.558, "p99": 751.091, "pg_ms_per_query": 456.57}
+{"sut": "mv", "workload": "family", "clients": 12, "write_rate": 0, "runs": 3, "qps": 182.962, "p50": 73.352, "p99": 147.586, "pg_ms_per_query": 60.639}

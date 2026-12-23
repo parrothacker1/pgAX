@@ -1,0 +1,8 @@
+{"sut": "pg", "workload": "point", "clients": 12, "write_rate": 0, "runs": 3, "qps": 193825.725, "p50": 0.057, "p99": 0.105, "pg_ms_per_query": 0.004}
+{"sut": "pg", "workload": "agg", "clients": 12, "write_rate": 0, "runs": 3, "qps": 3.146, "p50": 3006.984, "p99": 6267.957, "pg_ms_per_query": 3706.527}
+{"sut": "pg", "workload": "family", "clients": 12, "write_rate": 0, "runs": 3, "qps": 6.316, "p50": 1470.002, "p99": 4997.069, "pg_ms_per_query": 1861.495}
+{"sut": "pg", "workload": "point-200c", "clients": 200, "write_rate": 0, "runs": 3, "qps": 94556.817, "p50": 2.074, "p99": 4.288, "pg_ms_per_query": 0.012}
+{"sut": "pg", "workload": "mixed", "clients": 12, "write_rate": 0, "runs": 3, "qps": 7.018, "p50": 1363.454, "p99": 2858.064, "pg_ms_per_query": 1679.012}
+{"sut": "pg", "workload": "mixed", "clients": 12, "write_rate": 1, "runs": 3, "qps": 7.028, "p50": 1376.612, "p99": 2888.356, "pg_ms_per_query": 1679.313}
+{"sut": "pg", "workload": "mixed", "clients": 12, "write_rate": 50, "runs": 3, "qps": 6.931, "p50": 1386.647, "p99": 2960.313, "pg_ms_per_query": 1687.183}
+{"sut": "pg", "workload": "staleness", "write_via": "direct", "fresh": 10, "stale_after_8s": 0, "lag_ms_p50": 1.35, "lag_ms_max": 1.43}
