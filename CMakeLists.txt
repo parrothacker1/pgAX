@@ -12,3 +12,7 @@ add_subdirectory(src/parser)
 add_subdirectory(src/planner)
 
 add_executable(pgAX src/main.cpp)
+
+target_link_libraries(pgAX PRIVATE pgax_network)
+target_link_libraries(pgAX PRIVATE pgax_planner)
+target_link_libraries(pgAX PRIVATE pgax_parser)
