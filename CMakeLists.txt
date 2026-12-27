@@ -9,6 +9,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 add_compile_options(-Wpadded)
 
+add_subdirectory(src/exceptions)
 add_subdirectory(src/network)
 add_subdirectory(src/parser)
 add_subdirectory(src/planner)

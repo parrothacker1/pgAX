@@ -2,11 +2,11 @@
 
 #include <cstddef>
 #include <cstdint>
-#include <filesystem>
+#include <filesystem> // IWYU pragma: export
 #include <format>
-#include <string>
-#include <string_view>
-#include <utility>
+#include <string>      // IWYU pragma: export
+#include <string_view> // IWYU pragma: export
+#include <utility>     // IWYU pragma: export
 
 namespace pgax::utils::logger {
 

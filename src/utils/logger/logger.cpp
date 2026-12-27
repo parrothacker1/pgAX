@@ -1,8 +1,15 @@
 #include "logger.hpp"
 
+#include "logger_error.hpp"
+
+#include <cerrno>
+
 namespace pgax::utils::logger {
 
 LogConfig Init(const std::string& config) {
+	if (config.empty()) {
+		throw exceptions::LoggerError("wal path is empty", EINVAL);
+	}
 	// TODO: open and mmap the file
 	return LogConfig{.mmap_file = config};
 }
