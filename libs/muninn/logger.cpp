@@ -10,13 +10,11 @@ LogConfig Init(const std::string& config) {
 	if (config.empty()) {
 		throw LoggerError("wal path is empty", EINVAL);
 	}
-	// TODO: open and mmap the file
 	return LogConfig{.mmap_file = config};
 }
 
 Logger::Logger(std::string name, std::filesystem::path file_path, const LogConfig& config)
     : name(std::move(name)), file_path(std::move(file_path)) {
-	// TODO: register file_path in the mmap header
 }
 
 void Logger::Trace(std::string_view message) noexcept {

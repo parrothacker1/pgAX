@@ -12,7 +12,7 @@ down the world tree.
 ## Use
 
 ```cmake
-add_subdirectory(libs/muninn)    # ratatosk logs through muninn
+add_subdirectory(libs/muninn)
 add_subdirectory(libs/ratatosk)
 target_link_libraries(app PRIVATE ratatosk::ratatosk)
 ```

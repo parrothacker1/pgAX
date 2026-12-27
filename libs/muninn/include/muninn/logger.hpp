@@ -61,7 +61,6 @@ private:
 
 	template <typename... ARGS>
 	void AppendLogF(Level level, std::format_string<ARGS...> fmt, ARGS&&... args) noexcept {
-		// TODO: format, then call AppendLog
 	}
 
 	std::string name;

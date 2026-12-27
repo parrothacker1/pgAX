@@ -14,7 +14,6 @@ add_subdirectory(libs/ratatosk)
 add_subdirectory(src/parser)
 add_subdirectory(src/planner)
 
-# pgAX only ever uses these names, never the library codenames
 add_library(pgax::logger ALIAS muninn)
 add_library(pgax::network ALIAS ratatosk)
 
