@@ -9,14 +9,19 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 add_compile_options(-Wpadded)
 
-add_subdirectory(src/exceptions)
-add_subdirectory(src/network)
+add_subdirectory(libs/muninn)
+add_subdirectory(libs/ratatosk)
 add_subdirectory(src/parser)
 add_subdirectory(src/planner)
-add_subdirectory(src/utils)
+
+# pgAX only ever uses these names, never the library codenames
+add_library(pgax::logger ALIAS muninn)
+add_library(pgax::network ALIAS ratatosk)
 
 add_executable(pgAX src/main.cpp)
 
-target_link_libraries(pgAX PRIVATE pgax_network)
+target_include_directories(pgAX PRIVATE src/include)
+target_link_libraries(pgAX PRIVATE pgax::logger)
+target_link_libraries(pgAX PRIVATE pgax::network)
 target_link_libraries(pgAX PRIVATE pgax_planner)
 target_link_libraries(pgAX PRIVATE pgax_parser)

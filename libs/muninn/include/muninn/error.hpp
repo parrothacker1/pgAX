@@ -3,7 +3,7 @@
 #include <string>
 #include <system_error>
 
-namespace pgax::exceptions {
+namespace muninn {
 
 class LoggerError : public std::system_error {
 public:
@@ -11,4 +11,4 @@ public:
 	}
 };
 
-} // namespace pgax::exceptions
+} // namespace muninn

@@ -8,7 +8,7 @@
 #include <string_view> // IWYU pragma: export
 #include <utility>     // IWYU pragma: export
 
-namespace pgax::utils::logger {
+namespace muninn {
 
 struct LogConfig {
 	std::filesystem::path mmap_file;
@@ -75,4 +75,4 @@ public:
 	~LogWriter();                       // trigger flush entire thing
 };
 
-} // namespace pgax::utils::logger
+} // namespace muninn

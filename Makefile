@@ -1,5 +1,5 @@
 CXX ?= g++
-SOURCES = $(shell find src -name '*.cpp' -o -name '*.hpp')
+SOURCES = $(shell find src libs -name '*.cpp' -o -name '*.hpp')
 
 define cmake_build
 	@cmake -B build -DCMAKE_CXX_COMPILER=$(CXX) -DCMAKE_BUILD_TYPE=$(1) -DCMAKE_EXPORT_COMPILE_COMMANDS=ON

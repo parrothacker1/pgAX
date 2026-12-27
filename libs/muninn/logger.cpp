@@ -1,14 +1,14 @@
-#include "logger.hpp"
+#include "muninn/logger.hpp"
 
-#include "logger_error.hpp"
+#include "muninn/error.hpp"
 
 #include <cerrno>
 
-namespace pgax::utils::logger {
+namespace muninn {
 
 LogConfig Init(const std::string& config) {
 	if (config.empty()) {
-		throw exceptions::LoggerError("wal path is empty", EINVAL);
+		throw LoggerError("wal path is empty", EINVAL);
 	}
 	// TODO: open and mmap the file
 	return LogConfig{.mmap_file = config};
@@ -52,4 +52,4 @@ LogWriter::LogWriter(Level min_filter_level, const LogConfig& config) {
 LogWriter::~LogWriter() {
 }
 
-} // namespace pgax::utils::logger
+} // namespace muninn
