@@ -12,6 +12,7 @@ add_compile_options(-Wpadded)
 add_subdirectory(src/network)
 add_subdirectory(src/parser)
 add_subdirectory(src/planner)
+add_subdirectory(src/utils)
 
 add_executable(pgAX src/main.cpp)
 
